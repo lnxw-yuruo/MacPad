@@ -1,0 +1,4 @@
+module MacPadSyntax {
+    header "MacPadSyntax.h"
+    export *
+}

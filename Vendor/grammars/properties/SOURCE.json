@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/tree-sitter-grammars/tree-sitter-properties",
+  "version": "v0.3.0",
+  "archiveURL": "https://codeload.github.com/tree-sitter-grammars/tree-sitter-properties/tar.gz/v0.3.0",
+  "archiveSHA256": "afda73133465ed29229eb54da657ea931fc806921ce5c6f193210314bf742bed",
+  "copiedPaths": [
+    "src",
+    "queries",
+    "LICENSE",
+    "README.md"
+  ]
+}

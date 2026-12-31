@@ -1,0 +1,82 @@
+{
+  "approved": "2026-11-30",
+  "sourcePixels": [
+    1254,
+    1254
+  ],
+  "sourceBuild": 36,
+  "built": true,
+  "files": {
+    "branding/app-icon-master.png": {
+      "bytes": 1675953,
+      "sha256": "4e3fda307ea3c931a908b2fdffbac0dceb2df739b8dfd874aed4f470bf00e409"
+    },
+    "branding/app-icon-1024.png": {
+      "bytes": 1159428,
+      "sha256": "1df6a0c167b56db7c4c7ae3f1ecbaba88f9138841229621d1f35886e9913e58e"
+    },
+    "MacPad/Resources/AppIcon.icns": {
+      "bytes": 1900798,
+      "sha256": "216800eeb6986ea88ff51fc3db16e9b4d5f08731cf9b62434b720895db4995fd"
+    },
+    "branding/macpad-lockup-light.svg": {
+      "bytes": 1550792,
+      "sha256": "e7297975a6be33be1f3cfc43ea37f83a26d10bb2ae6c5e774642cbf815b73ceb"
+    },
+    "branding/macpad-lockup-dark.svg": {
+      "bytes": 1550792,
+      "sha256": "631f19b17207a77de9c6680fc6f78329216822403ff809e0908fa531b7c808bb"
+    },
+    "branding/macpad-lockup-light@2x.png": {
+      "bytes": 215679,
+      "sha256": "d746145eaa205debf553c4de95d55f56423da16a36d90ae723dabf855618d0f3"
+    },
+    "branding/macpad-lockup-dark@2x.png": {
+      "bytes": 215349,
+      "sha256": "7117face897c90f013c1289efdda0a8248dc996324072aa0047b469531355d74"
+    },
+    "branding/AppIcon.iconset/icon_128x128.png": {
+      "bytes": 22122,
+      "sha256": "50df91128d072a9f5483c1f4e3e1cc5d1bb0bc8e435ef5787fd1821b6389b1c6"
+    },
+    "branding/AppIcon.iconset/icon_128x128@2x.png": {
+      "bytes": 74074,
+      "sha256": "1da953633ef7ba74a3d9d5c8d931334535f90f6d7a4a812baa59fcba12c376d8"
+    },
+    "branding/AppIcon.iconset/icon_16x16.png": {
+      "bytes": 816,
+      "sha256": "8bb0d0ebb5c7f0884a53e2dfa7883c7457e1efdfd70b00c0565493ae55168b79"
+    },
+    "branding/AppIcon.iconset/icon_16x16@2x.png": {
+      "bytes": 2219,
+      "sha256": "36ee3e43defdfc861e120959a5f654a393e1866020254e14876870fd4fa0d100"
+    },
+    "branding/AppIcon.iconset/icon_256x256.png": {
+      "bytes": 74074,
+      "sha256": "1da953633ef7ba74a3d9d5c8d931334535f90f6d7a4a812baa59fcba12c376d8"
+    },
+    "branding/AppIcon.iconset/icon_256x256@2x.png": {
+      "bytes": 279038,
+      "sha256": "8ad1432640b6886159b6f34081194b8bc6721b72983f74a96947b1a77c5f3106"
+    },
+    "branding/AppIcon.iconset/icon_32x32.png": {
+      "bytes": 2219,
+      "sha256": "36ee3e43defdfc861e120959a5f654a393e1866020254e14876870fd4fa0d100"
+    },
+    "branding/AppIcon.iconset/icon_32x32@2x.png": {
+      "bytes": 6728,
+      "sha256": "ddeac4f05c58d995de40fd2e9b27689d9e4de734d56d4529473bc3058d0c72b9"
+    },
+    "branding/AppIcon.iconset/icon_512x512.png": {
+      "bytes": 279038,
+      "sha256": "8ad1432640b6886159b6f34081194b8bc6721b72983f74a96947b1a77c5f3106"
+    },
+    "branding/AppIcon.iconset/icon_512x512@2x.png": {
+      "bytes": 1159428,
+      "sha256": "1df6a0c167b56db7c4c7ae3f1ecbaba88f9138841229621d1f35886e9913e58e"
+    }
+  },
+  "localInstalled": true,
+  "websiteDeployed": true,
+  "appStoreBuild": 35
+}

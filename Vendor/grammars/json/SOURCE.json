@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/tree-sitter/tree-sitter-json",
+  "tag": "v0.24.8",
+  "archive": "https://codeload.github.com/tree-sitter/tree-sitter-json/tar.gz/refs/tags/v0.24.8",
+  "sha256": "acf6e8362457e819ed8b613f2ad9a0e1b621a77556c296f3abea58f7880a9213"
+}

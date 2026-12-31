@@ -1,0 +1,141 @@
+{
+  "runtime": {
+    "repository": "https://github.com/tree-sitter/tree-sitter",
+    "tag": "v0.25.6",
+    "sha256": "ac6ed919c6d849e8553e246d5cd3fa22661f6c7b6497299264af433f3629957c"
+  },
+  "grammars": {
+    "bash": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-bash",
+      "tag": "v0.23.3",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-bash/tar.gz/refs/tags/v0.23.3",
+      "sha256": "c682b81d0fe953d19f6632db3ba6e4f2db1efe1784f7a28bc5fcf6355d67335b"
+    },
+    "css": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-css",
+      "tag": "v0.23.2",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-css/tar.gz/refs/tags/v0.23.2",
+      "sha256": "5d442e8b04d8c743603172fb02664ae2b404f38f7a871d97cf2c89c1eedf8251"
+    },
+    "go": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-go",
+      "tag": "v0.23.4",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-go/tar.gz/refs/tags/v0.23.4",
+      "sha256": "967870d7d120e9b760e538aeb8331a72f70ffcca4f1eaf1e1dea5375886d25d2"
+    },
+    "html": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-html",
+      "tag": "v0.23.2",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-html/tar.gz/refs/tags/v0.23.2",
+      "sha256": "21fa4f2d4dcb890ef12d09f4979a0007814f67f1c7294a9b17b0108a09e45ef7"
+    },
+    "java": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-java",
+      "tag": "v0.23.5",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-java/tar.gz/refs/tags/v0.23.5",
+      "sha256": "cb199e0faae4b2c08425f88cbb51c1a9319612e7b96315a174a624db9bf3d9f0"
+    },
+    "javascript": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-javascript",
+      "tag": "v0.23.1",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-javascript/tar.gz/refs/tags/v0.23.1",
+      "sha256": "fc5b8f5a491a6db33ca4854b044b89363ff7615f4291977467f52c1b92a0c032"
+    },
+    "json": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-json",
+      "tag": "v0.24.8",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-json/tar.gz/refs/tags/v0.24.8",
+      "sha256": "acf6e8362457e819ed8b613f2ad9a0e1b621a77556c296f3abea58f7880a9213"
+    },
+    "markdown": {
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
+      "version": "v0.5.3",
+      "archiveURL": "https://codeload.github.com/tree-sitter-grammars/tree-sitter-markdown/tar.gz/v0.5.3",
+      "archiveSHA256": "df845b1ab7c7c163ec57d7fa17170c92b04be199bddab02523636efec5224ab6",
+      "copiedPaths": [
+        "tree-sitter-markdown/src",
+        "tree-sitter-markdown/queries",
+        "tree-sitter-markdown-inline/src",
+        "tree-sitter-markdown-inline/queries",
+        "common",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "properties": {
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-properties",
+      "version": "v0.3.0",
+      "archiveURL": "https://codeload.github.com/tree-sitter-grammars/tree-sitter-properties/tar.gz/v0.3.0",
+      "archiveSHA256": "afda73133465ed29229eb54da657ea931fc806921ce5c6f193210314bf742bed",
+      "copiedPaths": [
+        "src",
+        "queries",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "python": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-python",
+      "tag": "v0.23.6",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-python/tar.gz/refs/tags/v0.23.6",
+      "sha256": "630a0f45eccd9b69a66a07bf47d1568e96a9c855a2f30e0921c8af7121e8af96"
+    },
+    "sql": {
+      "repository": "https://github.com/DerekStride/tree-sitter-sql",
+      "version": "2d088525f3f986108d969dab526a0d7129281e24",
+      "archiveURL": "https://codeload.github.com/DerekStride/tree-sitter-sql/tar.gz/2d088525f3f986108d969dab526a0d7129281e24",
+      "archiveSHA256": "83eda1513d7568d6ea301af98150646b80eca47f79811cef6c4b909c80ddec66",
+      "copiedPaths": [
+        "src",
+        "queries",
+        "LICENSE",
+        "README.md"
+      ]
+    },
+    "swift": {
+      "repository": "https://github.com/alex-pinkus/tree-sitter-swift",
+      "tag": "0.7.1",
+      "archive": "https://codeload.github.com/alex-pinkus/tree-sitter-swift/tar.gz/refs/tags/0.7.1",
+      "sha256": "e3bcd98c07243e45ee1e85c3c03359cd38a85645544d8a3d5678076ec5f8c772",
+      "generatedSourceArchive": "https://github.com/alex-pinkus/tree-sitter-swift/releases/download/0.7.1/tree-sitter-swift.tar.gz",
+      "generatedSourceSHA256": "bf54b33510be340eb659129ed67b63d840c16034a2b1aa376c772eab8f987820"
+    },
+    "typescript": {
+      "repository": "https://github.com/tree-sitter/tree-sitter-typescript",
+      "tag": "v0.23.2",
+      "archive": "https://codeload.github.com/tree-sitter/tree-sitter-typescript/tar.gz/refs/tags/v0.23.2",
+      "sha256": "2c4ce711ae8d1218a3b2f899189298159d672870b5b34dff5d937bed2f3e8983"
+    },
+    "xml": {
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-xml",
+      "version": "v0.7.0",
+      "archiveURL": "https://codeload.github.com/tree-sitter-grammars/tree-sitter-xml/tar.gz/v0.7.0",
+      "archiveSHA256": "4330a6b3685c2f66d108e1df0448eb40c468518c3a66f2c1607a924c262a3eb9",
+      "copiedPaths": [
+        "xml/src",
+        "xml/queries",
+        "common",
+        "LICENSE",
+        "README.md",
+        "queries"
+      ],
+      "localChanges": [
+        "Copied queries/xml/highlights.scm to queries/highlights.scm for a common loader path."
+      ]
+    },
+    "yaml": {
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-yaml",
+      "tag": "v0.7.2",
+      "archive": "https://codeload.github.com/tree-sitter-grammars/tree-sitter-yaml/tar.gz/refs/tags/v0.7.2",
+      "sha256": "aeaff5731bb8b66c7054c8aed33cd5edea5f4cd2ac71654f3f6c2ba2073d8fac"
+    }
+  },
+  "localChanges": {
+    "java": "Additional constructor, field, annotation and punctuation/operator captures in queries/highlights.scm",
+    "json": "Additional punctuation captures in queries/highlights.scm",
+    "javascript": "Standalone require builtin heuristic omitted because highlight-only backend has no locals resolution",
+    "typescript": "JavaScript highlight queries are prepended at build time",
+    "markdown": "Block and inline queries combined using disjoint included ranges",
+    "sources": "Unused grammar.json, TypeScript TSX parser and non-C runtime bindings omitted"
+  }
+}

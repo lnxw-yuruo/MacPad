@@ -1,0 +1,15 @@
+{
+  "repository": "https://github.com/tree-sitter-grammars/tree-sitter-markdown",
+  "version": "v0.5.3",
+  "archiveURL": "https://codeload.github.com/tree-sitter-grammars/tree-sitter-markdown/tar.gz/v0.5.3",
+  "archiveSHA256": "df845b1ab7c7c163ec57d7fa17170c92b04be199bddab02523636efec5224ab6",
+  "copiedPaths": [
+    "tree-sitter-markdown/src",
+    "tree-sitter-markdown/queries",
+    "tree-sitter-markdown-inline/src",
+    "tree-sitter-markdown-inline/queries",
+    "common",
+    "LICENSE",
+    "README.md"
+  ]
+}

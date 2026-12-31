@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/alex-pinkus/tree-sitter-swift",
+  "tag": "0.7.1",
+  "archive": "https://codeload.github.com/alex-pinkus/tree-sitter-swift/tar.gz/refs/tags/0.7.1",
+  "sha256": "e3bcd98c07243e45ee1e85c3c03359cd38a85645544d8a3d5678076ec5f8c772",
+  "generatedSourceArchive": "https://github.com/alex-pinkus/tree-sitter-swift/releases/download/0.7.1/tree-sitter-swift.tar.gz",
+  "generatedSourceSHA256": "bf54b33510be340eb659129ed67b63d840c16034a2b1aa376c772eab8f987820"
+}

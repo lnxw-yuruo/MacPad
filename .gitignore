@@ -1,0 +1,22 @@
+# Build & packaging outputs
+.build/
+dist/
+DerivedData/
+build/
+
+# Xcode user data & local developer caches
+*.xcuserstate
+xcuserdata/
+com.apple.DeveloperTools/
+
+# Local environment & signing configs
+config/*.env
+!config/*.env.example
+.env
+.env.*
+
+# Python / tool caches & macOS metadata
+__pycache__/
+*.py[cod]
+.wrangler/
+.DS_Store

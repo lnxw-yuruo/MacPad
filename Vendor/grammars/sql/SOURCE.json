@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/DerekStride/tree-sitter-sql",
+  "version": "2d088525f3f986108d969dab526a0d7129281e24",
+  "archiveURL": "https://codeload.github.com/DerekStride/tree-sitter-sql/tar.gz/2d088525f3f986108d969dab526a0d7129281e24",
+  "archiveSHA256": "83eda1513d7568d6ea301af98150646b80eca47f79811cef6c4b909c80ddec66",
+  "copiedPaths": [
+    "src",
+    "queries",
+    "LICENSE",
+    "README.md"
+  ]
+}

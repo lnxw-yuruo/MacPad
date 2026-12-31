@@ -1,0 +1,17 @@
+{
+  "repository": "https://github.com/tree-sitter-grammars/tree-sitter-xml",
+  "version": "v0.7.0",
+  "archiveURL": "https://codeload.github.com/tree-sitter-grammars/tree-sitter-xml/tar.gz/v0.7.0",
+  "archiveSHA256": "4330a6b3685c2f66d108e1df0448eb40c468518c3a66f2c1607a924c262a3eb9",
+  "copiedPaths": [
+    "xml/src",
+    "xml/queries",
+    "common",
+    "LICENSE",
+    "README.md",
+    "queries"
+  ],
+  "localChanges": [
+    "Copied queries/xml/highlights.scm to queries/highlights.scm for a common loader path."
+  ]
+}
